@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "饲料加工设备招投标商机查询"
+display_name_en: "Feed Processing Equipment Tender Search"
+short_description: "饲料加工设备招中标首页快查，核验工艺产能、配料制粒、卫生防爆、交付验收与价格口径"
+description: "查询原料接收清理、粉碎、配料、混合、调质制粒、膨化、冷却、破碎筛分、液体喷涂、包装码垛及成套饲料生产线等设备招中标线索。默认全国近30天第1页，按需核验饲料品类与原料、工艺路线、产能粒度、配料精度与混合均匀度、颗粒规格、调质膨化条件、能耗介质、清洁防交叉污染、除尘防爆、安装验收及价格口径；区分主机、成套线、仓储输送、自动控制、实验室设备、改造维保和二手设备，不把粮食食品、肥料、生物质颗粒或单纯养殖投喂设备默认归入。分析默认近6个月并披露样本边界，不把关键词命中当确定可投商机。"
+default_prompt: "使用 $feed-processing-equipment-procurement-radar 查询饲料加工设备招投标商机，默认全国近30天第1页，按需核验工艺段、产能粒度、配料制粒、卫生安全、交付验收和价格口径。"
+examples_zh:
+- "查询山东近30天饲料加工设备招投标商机，先展示第1页，按粉碎配料、混合制粒、膨化冷却、包装码垛和成套生产线分类。"
+- "核验我提供的饲料生产线采购公告，整理饲料品类与原料、工艺路线、产能粒度、配料混合、调质制粒、能耗介质、除尘防爆、安装验收和价格口径。"
+- "分析饲料加工设备招中标情况，未指定时间时默认近6个月，区分主机、成套线、仓储输送、自动控制、实验室设备和改造维保，并说明样本覆盖与金额可比性限制。"
+examples_en:
+- "Find feed processing equipment tender opportunities in Shandong from the past 30 days, starting with page one and grouping grinding or batching, mixing or pelleting, extrusion or cooling, bagging or palletizing, and complete production lines."
+- "Check my feed production line procurement notice for stated feed and raw-material scope, process route, capacity and particle size, batching and mixing, conditioning and pelleting, utilities, dust and explosion controls, installation, acceptance and price basis."
+- "Analyze feed processing equipment tenders and awards, defaulting to the past six calendar months when unspecified, separating main machines, complete lines, storage and conveying, automation, laboratory equipment, and retrofit or maintenance while disclosing sample coverage and amount comparability limits."
+interface:
+  display_name: "饲料加工设备招投标商机查询"
+  short_description: "饲料加工设备招中标首页快查，核验工艺产能、配料制粒、卫生防爆、交付验收与价格口径"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $feed-processing-equipment-procurement-radar 查询饲料加工设备招投标商机，默认全国近30天第1页，按需核验工艺段、产能粒度、配料制粒、卫生安全、交付验收和价格口径。"
